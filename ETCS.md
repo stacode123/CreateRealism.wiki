@@ -6,7 +6,7 @@
 Now a few things before i start explaining:
 
 -The system assumes your traveling straight unless you press either "A" or "D" to indicate turn direction.
-
+- The overlay shows up in the top right when enabled in the config.The Admin of a server can also globally disable it.
 
 
 
