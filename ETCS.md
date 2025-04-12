@@ -1,4 +1,4 @@
-### This page will explain how the ETCS system works and what each part means:
+**This page will explain how the ETCS system works and what each part means:**
 
 ![2025-04-09_23 48 52](https://github.com/user-attachments/assets/f640df3e-1fe1-46e3-ba2a-5b317596d28c)
 
