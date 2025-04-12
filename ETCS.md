@@ -4,6 +4,7 @@
 ![2025-04-09_23 48 52](https://github.com/user-attachments/assets/f640df3e-1fe1-46e3-ba2a-5b317596d28c)
 
 Now a few things before i start explaining:
+
 -The system assumes your traveling straight unless you press either "A" or "D" to indicate turn direction.
 
 
