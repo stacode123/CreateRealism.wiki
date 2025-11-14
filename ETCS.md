@@ -5,13 +5,13 @@
 
 Now a few things before I start explaining:
 
--The system assumes your traveling straight unless you press either "A" or "D" to indicate the turn direction.
+- The system assumes your traveling straight unless you press either "A" or "D" to indicate the turn direction.
 - The overlay shows up in the top right when enabled in the config. The Admin of a server can also globally disable it.
 
 
 
  ### - 1 The Speedometer and Braking Curve.
-In the middle the needle shows you the current speed of the train on a scale presented on the outside. Around it there is an arc surrounding the speedometer. This is the braking curve. Whenever approaching a lower speed limit or a red signal, that curve will change to yellow and gradually "lower" itself down to the appropriate speed(20km/h in case of red signals). You should make sure your speedometer does not exceed the braking curve as that may lead to a passing of a red signal.
+In the middle the needle shows you the current speed of the train on a scale presented on the outside. Around it there is an arc surrounding the speedometer. This is the braking curve. Whenever approaching a lower speed limit or a red signal, that curve will change to yellow and gradually "lower" itself down to the appropriate speed(20km/h in the case of red signals). You should make sure your speedometer does not exceed the braking curve as that may lead to a passing of a red signal.
 
 - Gray - The Braking Curve is not changing
 - Yellow - The Braking Curve is dropping 

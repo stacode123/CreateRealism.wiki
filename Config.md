@@ -7,18 +7,18 @@ Edit the config file in the `config/realism-config` and `config/realism-common.t
 This config is available for op players only.
 ### Custom Train Acceleration 
 | **Config option**                     | Possible values | Default Value | Explanation                                                                                                                                                                   |
-| ------------------------------------- | --------------- | ------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+|---------------------------------------|-----------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Enable Custom Train Acceleration      | true/false      | true          | This will Enable/Disable custom train acceleration both custom and Realistic and fallback to default Create acceleration                                                      |
 | Allow Large Acceleration              | true/false      | true          | This will allow players to set higher than Create config set acceleration for trains. Setting this to true allows players to have trains with really high acceleration values |
 | Custom Train Acceleration Multiplayer | 0.1-5.0         | 1.0           | This will affect all trains set to Realistic in their settings                                                                                                                |
 ### Banking 
-| **Config option**                     | Possible values | Default Value | Explanation                                                    |
-| ------------------------------------- | --------------- | ------------- |----------------------------------------------------------------|
-| Enable Banking                       | true/false      | true          | This will Enable/Disable banking for ALL trains on the server. |
+| **Config option** | Possible values | Default Value | Explanation                                                    |
+|-------------------|-----------------|---------------|----------------------------------------------------------------|
+| Enable Banking    | true/false      | true          | This will Enable/Disable banking for ALL trains on the server. |
 ### ETCS
-| **Config option**                     | Possible values | Default Value | Explanation                                                    |
-| ------------------------------------- | --------------- | ------------- |----------------------------------------------------------------|
-| Enable ETCS                           | true/false      | true          | This will Enable/Disable ETCS for ALL trains on the server.    |
+| **Config option** | Possible values | Default Value | Explanation                                                 |
+|-------------------|-----------------|---------------|-------------------------------------------------------------|
+| Enable ETCS       | true/false      | true          | This will Enable/Disable ETCS for ALL trains on the server. |
 
 ## Client Config
 This config is available for all players individually.
@@ -31,10 +31,10 @@ This config is available for all players individually.
 ### Banking
 Banking = Tilting of the train on curves
 
-| **Config option** | Possible values | Default Value | Explanation                                                                                                       |
-|-------------------|-----------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-| Enable Banking    | true/false      | true          | This will Enable/Disable the rendering of trains banking/tilting client-side                                      |
-| Enable Player Tilt| true/false      | true          | This will Enable/Disable the tilting of the player camera when banking(FORGE ONLY).This will do nothing on Fabric |
+| **Config option**  | Possible values | Default Value | Explanation                                                                                                       |
+|--------------------|-----------------|---------------|-------------------------------------------------------------------------------------------------------------------|
+| Enable Banking     | true/false      | true          | This will Enable/Disable the rendering of trains banking/tilting client-side                                      |
+| Enable Player Tilt | true/false      | true          | This will Enable/Disable the tilting of the player camera when banking(FORGE ONLY).This will do nothing on Fabric |
  
 ### Other
 | **Config option** | Possible values | Default Value | Explanation                 |
