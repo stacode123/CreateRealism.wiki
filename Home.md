@@ -12,6 +12,7 @@ The Main Features of this mod are:
 - [Custom Train Acceleration](https://github.com/stacode123/CreateRealism/wiki/Banking)
 - [ETCS (European Train Control System) implementation](https://github.com/stacode123/CreateRealism/wiki/Acceleration)
 - [Track Overview](https://github.com/stacode123/CreateRealism/wiki/TrackOverview)
+- [Time Of Day Realistic Condition](https://github.com/stacode123/CreateRealism/wiki/TimeOfDay)
 
 
 To Customize the mod, use the [Config File](https://github.com/stacode123/CreateRealism/wiki/Config) and [Individual Train Settings](https://github.com/stacode123/CreateRealism/wiki/TrainSettings).
