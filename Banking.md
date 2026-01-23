@@ -10,12 +10,12 @@ This feature can be changed in each [train settings](https://github.com/stacode1
 
 :warning:
 **IMPORTANT**
-The Fabric release of the mod does nto include the players camera rotation when tilting trains. This is a limitation of Fabric itself.
-:warning:
+The Fabric release of the mod does not include the players camera rotation when tilting trains. This is a limitation of Fabric itself. 
+:warning: 
 
 ### - Tilt Settings
 The available settings are:
-- **None** - This Disables all nearly all tilting for the train except for a bit of tilt caused by centrifugal forces, making the train tilt to the OUTSIDE of the curve upt to 2 degrees.
+- **None** - This Disables all nearly all tilting for the train except for a bit of tilt caused by centrifugal forces, making the train tilt to the OUTSIDE of the curve up to 2 degrees.
 - **Passive** This imitates the passive tilt system used by many trains around the world. The train will tilt to the INSIDE of the curve up to 5 degrees depending on the speed and curve radius.
 - **Active** This is the most advanced tilt system. The train will tilt to the INSIDE of the curve up to around 10 degrees depending on the speed and curve radius.
 - **Custom** This allows you to input custom values for the tilt system.
