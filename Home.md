@@ -8,9 +8,9 @@ The mod is still in development, so expect bugs.
 :warning: **Always back up your world before using this or any other mod!** :warning:
 
 The Main Features of this mod are:
-- [Train Banking/Tilting](https://github.com/stacode123/CreateRealism/wiki/ETCS)
-- [Custom Train Acceleration](https://github.com/stacode123/CreateRealism/wiki/Banking)
-- [ETCS (European Train Control System) implementation](https://github.com/stacode123/CreateRealism/wiki/Acceleration)
+- [Train Banking/Tilting](https://github.com/stacode123/CreateRealism/wiki/Banking)
+- [Custom Train Acceleration](https://github.com/stacode123/CreateRealism/wiki/Acceleration)
+- [ETCS (European Train Control System) implementation](https://github.com/stacode123/CreateRealism/wiki/)
 - [Track Overview](https://github.com/stacode123/CreateRealism/wiki/TrackOverview)
 - [Time Of Day Realistic Condition](https://github.com/stacode123/CreateRealism/wiki/TimeOfDay)
 
