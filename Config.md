@@ -19,15 +19,28 @@ This config is available for op players only.
 | **Config option** | Possible values | Default Value | Explanation                                                 |
 |-------------------|-----------------|---------------|-------------------------------------------------------------|
 | Enable ETCS       | true/false      | true          | This will Enable/Disable ETCS for ALL trains on the server. |
+  
 
 ## Client Config
 This config is available for all players individually.
 ### General
-| **Config option** | Possible values | Default Value | Explanation                                    |
-|-------------------|-----------------|---------------|------------------------------------------------|
-| ETCS Enable       | true/false      | true          | This will Enable/Disable the ETCS overlay      |
-| ETCS Size         | 0.1-2.0         | 0.25          | The size of the ETCS overlay                   |
-| ETCS Sounds       | true/false      | true          | The will Enable/Disable the Sound made by ETCS |
+#### Overlay
+
+| **Config option** | Possible values | Default Value | Explanation                                                        |
+|-------------------|-----------------|---------------|--------------------------------------------------------------------|
+| Overlay Enable    | true/false      | true          | This will Enable/Disable the track overview overlay                |
+| Overlay MPH       | true/false      | false         | This will change the speed on the track overview to miles per hour |
+
+
+#### ETCS
+| **Config option** | Possible values | Default Value | Explanation                                                |
+|-------------------|-----------------|---------------|------------------------------------------------------------|
+| ETCS Enable       | true/false      | true          | This will Enable/Disable the ETCS overlay                  |
+| ETCS Size         | 0.1-2.0         | 0.25          | The size of the ETCS overlay                               |
+| ETCS Sounds       | true/false      | true          | The will Enable/Disable the Sound made by ETCS             |
+| ETCS MPH          | true/false      | false         | This will switch ETCS into showing speed in miles per hour |
+
+
 ### Banking
 Banking = Tilting of the train on curves
 
