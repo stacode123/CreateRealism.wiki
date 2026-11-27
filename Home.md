@@ -9,7 +9,7 @@ The mod is still in development, so expect bugs.
 
 ## Features
 
-- [ETCS](ETCS) — onboard signal and speed supervision, a braking curve, track overview and an interactive cab display.
+- [ETCS](ETCS) — onboard signal and speed supervision, a braking curve, track overview and an interactive full-screen display.
 - [Route Guidance](RouteGuidance) — choose a destination station and the train follows the route through junctions.
 - [Realistic Acceleration](Acceleration) — acceleration depends on train weight and locomotive power.
 - [Banking / Tilting](Banking) — trains lean into curves, with several per-train tilt modes.
@@ -19,8 +19,8 @@ The mod is still in development, so expect bugs.
 ## Quick start
 
 1. Assemble a train and sit at its controls.
-2. The ETCS HUD appears while you are driving. Press `V` to open the full-screen cab display.
-3. Open a station screen and click the gear icon (or use the wrench key on the cab display) to change that train's settings.
+2. The ETCS HUD appears while you are driving. Press `V` to open it full-screen.
+3. Open a station screen and click the gear icon (or use the wrench key in the full-screen view) to change that train's settings.
 
 ## Requirements
 

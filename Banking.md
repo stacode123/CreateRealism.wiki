@@ -22,7 +22,7 @@ On Fabric the player camera does not rotate with the train. Camera tilt works on
   - **Tilt Intensity** — how strongly the train tilts towards the maximum angle.
   - **Tilt Direction** — **Inside** tilts into the curve, **Outside** tilts away from it.
 
-The tilt mode can be changed from the station gear icon or from the wrench key on the ETCS cab display. See [Train Settings](TrainSettings).
+The tilt mode can be changed from the station gear icon or from the wrench key on the full-screen ETCS display. See [Train Settings](TrainSettings).
 
 ## Related pages
 

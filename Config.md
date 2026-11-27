@@ -49,8 +49,8 @@ Edit the files directly, or use the in-game config editor available from Create'
 | Option | Values | Default | Description |
 |--------|--------|---------|-------------|
 | ETCS Enable | true/false | true | Enables the ETCS display for this player. |
-| ETCS Size | 0.1–2.0 | 0.25 | Size of the compact ETCS HUD overlay. |
-| ETCS MPH | true/false | false | Shows ETCS speeds in miles per hour. Can also be switched by clicking the unit label on the cab display. |
+| ETCS Size | 0.1–2.0 | 0.25 | Size of the ETCS HUD overlay. |
+| ETCS MPH | true/false | false | Shows ETCS speeds in miles per hour. Can also be switched by clicking the unit label on the full-screen display. |
 | ETCS Sounds | true/false | true | Enables ETCS warning and button sounds. |
 
 ### Banking

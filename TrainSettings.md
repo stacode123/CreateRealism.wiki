@@ -5,7 +5,7 @@ Every train has its own settings that affect its behaviour. They are saved with 
 ## Opening the settings
 
 - **From a station:** open a station screen and click the gear icon next to the train.
-- **From the cab display:** while driving, press `V`, then click the wrench key.
+- **From the full-screen display:** while driving, press `V`, then click the wrench key.
 
 ![The gear icon on a station screen](Station.png)
 
@@ -16,7 +16,7 @@ The window has two tabs:
 - **Tilt** — banking/tilting behaviour.
 - **Acceleration** — acceleration behaviour.
 
-Click a setting to cycle through its available modes. Fields for custom values only appear when the selected mode needs them. Press **Confirm** to apply the changes. Changes made from the cab display are saved as you make them; press **Main** to leave.
+Click a setting to cycle through its available modes. Fields for custom values only appear when the selected mode needs them. Press **Confirm** to apply the changes. Changes made from the full-screen display are saved as you make them; press **Main** to leave.
 
 ## Tilt settings
 

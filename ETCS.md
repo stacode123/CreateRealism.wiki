@@ -2,22 +2,13 @@
 
 Create Realism adds an onboard ETCS (European Train Control System) display to manually driven trains. It shows the track ahead, signal state, speed limits (with Create: Tramways) and a braking curve so you know when to start slowing down.
 
-The display only appears while you are **at a train's controls**, not when riding as a passenger.
-
 ## Opening the display
 
-There are two ways to view the ETCS display:
+The display appears in the top-right corner while driving. Its size and speed unit can be changed in the [client config](Config).
 
-- **Compact HUD** — shown in the top-right corner while driving. Its size and speed unit can be changed in the [client config](Config).
-- **Cab display** — a full-screen, interactive version of the same display. Press `V` by default (rebindable under Controls → Create: Realism → Open ETCS Display).
-
-`ESC` closes the cab display without releasing the train controls. Pressing `ESC` again (after releasing it) leaves the controls as usual. The cab display keeps the game running in singleplayer, so the train, messages and route stay live while it is open.
+Press `V` by default (rebindable under Controls → Create: Realism → Open ETCS Display) to open the same display full-screen, with clickable bezel keys.
 
 ## Display overview
-
-![Cab display key map](etcs-cab-keys.png)
-
-*The cab display with its bezel keys highlighted.*
 
 ### 1. Speedometer and braking curve
 
@@ -29,7 +20,7 @@ The arc around the speedometer is the **braking curve** for the next restriction
 - **Yellow** — the braking curve is dropping; start braking soon.
 - **Red** — your speed is above the braking curve; brake now.
 
-The unit shown on the display is client-side: click the small km/h or mph label on the cab display to switch, or change the ETCS MPH option in the [client config](Config). Without Create: Tramways the display supervises against a 300 km/h ceiling; Create's own train top speed still limits the train.
+The unit shown on the display can be switched by clicking the small km/h or mph label in the full-screen view, or with the ETCS MPH option in the [client config](Config). Without Create: Tramways the display supervises against a 300 km/h ceiling; Create's own train top speed still limits the train.
 
 ### 2. Track overview
 
@@ -39,17 +30,17 @@ The vertical strip beside the speedometer shows the track ahead:
 - With Create: Tramways installed, every speed-limit sign ahead appears as its own flag with the limit in km/h.
 - Signals and limits move closer as you travel, and the strip updates automatically when the track ahead clears.
 
-Press `+` or `-` to zoom the overview between 1, 2 and 4 km ahead. The cab display also has clickable zoom keys on its right edge.
+Press `+` or `-` to zoom the overview between 1, 2 and 4 km ahead. The full-screen view also has clickable zoom keys on its right edge.
 
 ### 3. Message window
 
-The cab display has a message window for route-guidance and status messages. Each message has a timestamp and a severity-coloured border:
+The display has a message window for route-guidance and status messages. Each message has a timestamp and a severity-coloured border:
 
 - **Grey** — information.
 - **Amber** — advisory.
 - **Red** — warning.
 
-The two arrow keys above the bottom row page through the messages from the current drive.
+The two message arrow keys above the bottom row page through the messages from the current drive.
 
 ### 4. Target panel and turn chevrons
 
@@ -62,14 +53,14 @@ When [Route Guidance](RouteGuidance) is active, the right-hand panel shows:
 
 A small lamp beside the speed-unit label shows the route state: **amber** while a route request is pending, **green** once the server has confirmed it.
 
-### 5. Cab display keys
+### 5. Bezel keys
 
 | Key | Function |
 |-----|----------|
-| Main | Back to the default display / close the cab display |
+| Main | Back to the default display / close the display |
 | Over-ride | Not assigned |
 | Data view | Not assigned |
-| Spec | Route guidance settings ([Route Guidance](RouteGuidance)) |
+| Route | Route guidance settings ([Route Guidance](RouteGuidance)) |
 | Wrench | Per-train settings ([Train Settings](TrainSettings)) |
 | Zoom + / − | Zoom the track overview |
 | Up / Down | Move the selection in a menu |

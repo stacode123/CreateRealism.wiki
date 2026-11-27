@@ -2,7 +2,7 @@
 
 Create Realism can change how each train accelerates. By default every train uses **Standard** acceleration: Create's base acceleration adjusted for the train's weight and power.
 
-The mode is a per-train setting, available from the station gear icon or from the wrench key on the ETCS cab display. See [Train Settings](TrainSettings).
+The mode is a per-train setting, available from the station gear icon or from the wrench key on the full-screen ETCS display. See [Train Settings](TrainSettings).
 
 ## None
 
