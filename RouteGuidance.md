@@ -12,6 +12,10 @@ Route Guidance is a manual-driving aid: choose a destination station and the ETC
 
 To remove the route, open **Route → Clear route**. **Main** returns to the normal display.
 
+![Selecting a destination station](route-destination-picker.png)
+
+*Searching for a station with the Route → Set destination picker.*
+
 ## What it does
 
 - **Route-aware ETCS scan** — the scan follows the calculated path to the destination station instead of assuming the track continues straight, and stops at that station.

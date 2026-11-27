@@ -20,6 +20,10 @@ Unlike Create's Time of Day condition, which only departs if it happens to tick 
 
 Add the **Time of Day Realistic** condition to a schedule in the same place you would use Create's Time of Day condition, then set the hour and minute. No extra configuration is required.
 
+![Time of Day Realistic condition in the Condition Editor](time-of-day-condition.png)
+
+*The condition in Create's Condition Editor.*
+
 ## Related pages
 
 - [Train Settings](TrainSettings)

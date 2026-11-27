@@ -10,6 +10,10 @@ Press `V` by default (rebindable under Controls → Create: Realism → Open ETC
 
 ## Display overview
 
+![ETCS display with an active route](etcs-active-route.png)
+
+*The ETCS display with an active route to Warszawa 1.*
+
 ### 1. Speedometer and braking curve
 
 The needle shows the train's current speed on the scale around it.
