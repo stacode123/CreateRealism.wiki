@@ -1,7 +1,26 @@
-# Time Of Day Realistic Condition (Beta)
+# Realistic Time of Day (Timetable)
 
-This feature adds a new condition for trains that work just like the time of day condition, except that it takes into account things like delays. The original condition
- Waits until the time of day it is set to and then departs. In contrast, the Realistic condition will check at what time it was supposed to arrive, and if it already passed that time
-it will depart immediately upon arrival (Unless you have other conditions that prevent it from departing).
+Create Realism adds a **Time of Day Realistic** condition for train schedules. It behaves like Create's Time of Day condition, but it is timetable-aware: a train that arrives late does not miss its departure and wait a whole day.
 
-:warning: **This feature doesn't completely work, do not use it on server where stability of your train network is a priority!**
+## How it works
+
+Each stop books an absolute **departure slot** in world day time:
+
+- When the train arrives, the configured time of day is booked as the departure slot (the first matching time on or after arrival).
+- If the train is late, the slot is already in the past and it departs as soon as any other waiting conditions allow.
+- At following stops the train keeps departing immediately until the timetable catches up with it again.
+- Slots are strictly increasing. A loop that calls at the same station twice books the next day instead of departing on the spot.
+- A train that is more than 7 in-game days behind is re-timetabled onto the next slot after its arrival, so it does not sprint through a large backlog.
+
+Everything is calculated from the world's day time. Mods that change how fast day time advances, or freeze it, cannot desynchronise the timetable, and a booked slot cannot be missed by a large time step.
+
+Unlike Create's Time of Day condition, which only departs if it happens to tick inside a narrow window around the configured time, the Realistic condition checks whether day time has reached the slot every tick.
+
+## Setup
+
+Add the **Time of Day Realistic** condition to a schedule in the same place you would use Create's Time of Day condition, then set the hour and minute. No extra configuration is required.
+
+## Related pages
+
+- [Train Settings](TrainSettings)
+- [Config](Config)

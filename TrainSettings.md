@@ -1,36 +1,50 @@
 # Individual Train Settings
-**Each train has its own settings affecting its behavior.**
 
-#### The Settings can be accessed by clicking on the gear icon when a train is at a station.
-![Station.png](Station.png)
-#### This will open a settings window where you can configure the different parameters of the train.
-![Settings.png](Settings.png)
+Every train has its own settings that affect its behaviour. They are saved with the train and synced to all players.
 
-The Train Settings are split into two tabs:
-- **Tilt** - Settings affecting the Banking/Tilting of the train.
-- **Acceleration** - The Acceleration settings of the train.
+## Opening the settings
 
-By pressing on either button, you will cycle through the different available settings for the respective tab.
-Fields for inputting custom values show up only if the selected setting requires it.
+- **From a station:** open a station screen and click the gear icon next to the train.
+- **From the cab display:** while driving, press `V`, then click the wrench key.
 
-### - Tilt Settings
-The available settings are:
-- **None** - This Disables all nearly all tilting for the train except for a bit of tilt caused by centrifugal forces, making the train tilt to the OUTSIDE of the curve upt to 2 degrees.
-- **Passive** This imitates the passive tilt system used by many trains around the world. The train will tilt to the INSIDE of the curve up to 5 degrees depending on the speed and curve radius.
-- **Active** This is the most advanced tilt system. The train will tilt to the INSIDE of the curve up to around 10 degrees depending on the speed and curve radius.
-- **Custom** This allows you to input custom values for the tilt system.
-  - **Min Speed** - The minimum speed the train needs to be at to start tilting.
-  - **Max Tilt Angle** - The maximum angle the train can tilt in degrees.
-  - **Tilt Intensity** - How much the train tilts up to the Max Tilt Angle.
-  - **Tilt Direction** - The direction the train tilts. "Inside" makes the train tilt to the inside of the curve, while "Outside" makes the train tilt to the outside of the curve.
+![The gear icon on a station screen](Station.png)
 
-### - Acceleration Settings
-The available settings are:
-- **None** - This makes the train accelerate at a constant speed like in base Create.
-- **Realistic** This makes the train accelerate based on the Create acceleration config with the added effect of weight and train power.
-![img.png](accel.png)
-- **Custom** This allows you to input custom acceleration yourself limited to EITHER the base Create acceleration OR an arbitrary number depending on the config setting "Allow Large Acceleration."
-  - **Acceleration** - The acceleration of the train in m/s^2.
+![The train settings window](Settings.png)
 
-#### After changing the settings, you need to press the "Confirm" button to apply the changes.
-  
+The window has two tabs:
+
+- **Tilt** — banking/tilting behaviour.
+- **Acceleration** — acceleration behaviour.
+
+Click a setting to cycle through its available modes. Fields for custom values only appear when the selected mode needs them. Press **Confirm** to apply the changes. Changes made from the cab display are saved as you make them; press **Main** to leave.
+
+## Tilt settings
+
+- **Disabled** — no tilting at all.
+- **None** — only centrifugal tilt to the outside of the curve, up to about 2°.
+- **Passive** — tilts into the curve like a passive tilt system, up to about 4°. Starts at 80 km/h.
+- **Active** — tilts into the curve up to about 8°. Starts at 40 km/h.
+- **Custom** — your own parameters:
+  - **Min Speed** — minimum speed before tilting starts.
+  - **Max Tilt Angle** — maximum tilt angle in degrees.
+  - **Tilt Intensity** — how strongly the train tilts towards the maximum angle.
+  - **Tilt Direction** — **Inside** tilts into the curve, **Outside** tilts away from it.
+
+See [Banking / Tilting](Banking) for more detail.
+
+## Acceleration settings
+
+- **None** — Create's stock constant acceleration.
+- **Standard** — acceleration based on Create's config, reduced by the number of carriages and offset by the number of locomotives (carriages with a conductor).
+- **Custom** — a fixed acceleration value in m/s².
+
+![Carriage weight penalty](accel.png)
+
+The maximum custom acceleration is Create's base acceleration, or 50 m/s² when **Allow Large Acceleration** is enabled in the [server config](Config).
+
+See [Realistic Acceleration](Acceleration) for more detail.
+
+## Related pages
+
+- [Config](Config)
+- [ETCS](ETCS)

@@ -1,26 +1,30 @@
 # Train Banking / Tilting
-Create Realism add realistic train banking and active train tilting.
+
+Create Realism adds realistic train banking and active train tilting. High-speed trains tilt into curves to reduce lateral forces on passengers; trains without a tilt system are pushed outwards by centrifugal force instead.
 
 [IRL Train Tilt Example](https://youtu.be/OJ7uYZabMKo)
 
-High-speed trains tilt into curves to reduce lateral forces on passengers. Create Realism simulates this by tilting the train cars when going around curves.
-Additionally, trains that don't have those systems get affected by centrifugal forces and tilt outwards a bit.
+Banking only applies on curved track and is a per-train setting. It can also be disabled globally in the [server config](Config).
 
-This feature can be changed in each [train settings](https://github.com/stacode123/CreateRealism/wiki/TrainSettings)
-
+:warning: **Fabric limitation**
+On Fabric the player camera does not rotate with the train. Camera tilt works on Forge and NeoForge.
 :warning:
-**IMPORTANT**
-The Fabric release of the mod does not include the players camera rotation when tilting trains. This is a limitation of Fabric itself. 
-:warning: 
 
-### - Tilt Settings
-The available settings are:
-- **Disabled** - This Disables All tilting.
-- **None** - This Disables all nearly all tilting for the train except for a bit of tilt caused by centrifugal forces, making the train tilt to the OUTSIDE of the curve up to 2 degrees.
-- **Passive** This imitates the passive tilt system used by many trains around the world. The train will tilt to the INSIDE of the curve up to 5 degrees depending on the speed and curve radius.
-- **Active** This is the most advanced tilt system. The train will tilt to the INSIDE of the curve up to around 10 degrees depending on the speed and curve radius.
-- **Custom** This allows you to input custom values for the tilt system.
-    - **Min Speed** - The minimum speed the train needs to be at to start tilting.
-    - **Max Tilt Angle** - The maximum angle the train can tilt in degrees.
-    - **Tilt Intensity** - How much the train tilts up to the Max Tilt Angle.
-    - **Tilt Direction** - The direction the train tilts. "Inside" makes the train tilt to the inside of the curve, while "Outside" makes the train tilt to the outside of the curve.
+## Tilt settings
+
+- **Disabled** — no tilting at all.
+- **None** — only centrifugal tilt to the **outside** of the curve, up to about 2°.
+- **Passive** — tilts to the **inside** of the curve like the passive tilt systems used by many real trains, up to about 4°. Starts at 80 km/h.
+- **Active** — the most advanced mode; tilts to the **inside** of the curve up to about 8°. Starts at 40 km/h.
+- **Custom** — your own parameters:
+  - **Min Speed** — minimum speed before tilting starts.
+  - **Max Tilt Angle** — maximum tilt angle in degrees.
+  - **Tilt Intensity** — how strongly the train tilts towards the maximum angle.
+  - **Tilt Direction** — **Inside** tilts into the curve, **Outside** tilts away from it.
+
+The tilt mode can be changed from the station gear icon or from the wrench key on the ETCS cab display. See [Train Settings](TrainSettings).
+
+## Related pages
+
+- [Train Settings](TrainSettings)
+- [Config](Config)

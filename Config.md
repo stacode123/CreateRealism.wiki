@@ -1,55 +1,72 @@
 # Config
-#### This part of the wiki will show all available configuration options and explain what they do.
 
-Edit the config file in the `config/realism-config` and `config/realism-common.toml` file or Edit the config using the in game config editor provided by Create (The goggles on the left of the esc menu).
+Create Realism has two config files:
 
-## Common Config
-This config is available for op players only.
-### Custom Train Acceleration 
-| **Config option**                     | Possible values | Default Value | Explanation                                                                                                                                                                   |
-|---------------------------------------|-----------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enable Custom Train Acceleration      | true/false      | true          | This will Enable/Disable custom train acceleration both custom and Realistic and fallback to default Create acceleration                                                      |
-| Allow Large Acceleration              | true/false      | true          | This will allow players to set higher than Create config set acceleration for trains. Setting this to true allows players to have trains with really high acceleration values |
-| Custom Train Acceleration Multiplayer | 0.1-5.0         | 1.0           | This will affect all trains set to Realistic in their settings                                                                                                                |
-### Banking 
-| **Config option** | Possible values | Default Value | Explanation                                                    |
-|-------------------|-----------------|---------------|----------------------------------------------------------------|
-| Enable Banking    | true/false      | true          | This will Enable/Disable banking for ALL trains on the server. |
-### ETCS
-| **Config option** | Possible values | Default Value | Explanation                                                 |
-|-------------------|-----------------|---------------|-------------------------------------------------------------|
-| Enable ETCS       | true/false      | true          | This will Enable/Disable ETCS for ALL trains on the server. |
-  
+- `config/realism-common.toml` — server-wide gameplay options. On a dedicated server these are controlled by the operator.
+- `config/realism-client.toml` — per-player display options.
 
-## Client Config
-This config is available for all players individually.
-### General
-#### Overlay
+Edit the files directly, or use the in-game config editor available from Create's pause-menu goggles.
 
-| **Config option** | Possible values | Default Value | Explanation                                                        |
-|-------------------|-----------------|---------------|--------------------------------------------------------------------|
-| Overlay Enable    | true/false      | true          | This will Enable/Disable the track overview overlay                |
-| Overlay MPH       | true/false      | false         | This will change the speed on the track overview to miles per hour |
+## Common config
 
+### Custom Train Acceleration
 
-#### ETCS
-| **Config option** | Possible values | Default Value | Explanation                                                |
-|-------------------|-----------------|---------------|------------------------------------------------------------|
-| ETCS Enable       | true/false      | true          | This will Enable/Disable the ETCS overlay                  |
-| ETCS Size         | 0.1-2.0         | 0.25          | The size of the ETCS overlay                               |
-| ETCS Sounds       | true/false      | true          | The will Enable/Disable the Sound made by ETCS             |
-| ETCS MPH          | true/false      | false         | This will switch ETCS into showing speed in miles per hour |
-
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Enable Custom Train Acceleration | true/false | true | Enables the Standard and Custom acceleration modes. When false, all trains use Create's stock acceleration. |
+| Custom Train Acceleration Multiplayer | 0.1–5.0 | 1.0 | How strongly extra carriages slow down trains using the Standard mode. |
+| Allow Large Acceleration | true/false | true | Allows custom acceleration values above Create's base acceleration, up to 50 m/s². |
 
 ### Banking
-Banking = Tilting of the train on curves
 
-| **Config option**  | Possible values | Default Value | Explanation                                                                                                       |
-|--------------------|-----------------|---------------|-------------------------------------------------------------------------------------------------------------------|
-| Enable Banking     | true/false      | true          | This will Enable/Disable the rendering of trains banking/tilting client-side                                      |
-| Enable Player Tilt | true/false      | true          | This will Enable/Disable the tilting of the player camera when banking(FORGE ONLY).This will do nothing on Fabric |
- 
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Global Banking Enable | true/false | true | Enables or disables banking for all trains on the server. |
+
+### ETCS
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Global ETCS Enable | true/false | true | Enables or disables ETCS for all trains on the server. |
+
+### Route Guidance
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Signal Block Reservation | true/false | true | Reserves signal blocks within the stopping distance ahead of manually driven trains that use route guidance, so other trains do not claim them. |
+
+## Client config
+
+### Overlay
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Enable Overlay | true/false | true | Enables the track-placement overlay. |
+| Use mph | true/false | false | Shows the track-placement overlay speeds in miles per hour. |
+
+### ETCS
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| ETCS Enable | true/false | true | Enables the ETCS display for this player. |
+| ETCS Size | 0.1–2.0 | 0.25 | Size of the compact ETCS HUD overlay. |
+| ETCS MPH | true/false | false | Shows ETCS speeds in miles per hour. Can also be switched by clicking the unit label on the cab display. |
+| ETCS Sounds | true/false | true | Enables ETCS warning and button sounds. |
+
+### Banking
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| Enable Banking | true/false | true | Enables train banking rendering for this player. |
+| Enable Player Tilt | true/false | true | Rotates the player camera with the train. Forge and NeoForge only; does nothing on Fabric. |
+
 ### Other
-| **Config option** | Possible values | Default Value | Explanation                 |
-|-------------------|-----------------|---------------|-----------------------------|
-| Debug             | true/false      | true          | This will enable-debug mode |
+
+| Option | Values | Default | Description |
+|--------|--------|---------|-------------|
+| debugMode | true/false | false | Enables debug output. |
+
+## Related pages
+
+- [Train Settings](TrainSettings)
+- [ETCS](ETCS)

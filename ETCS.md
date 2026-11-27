@@ -1,45 +1,93 @@
 # ETCS
-**This page will explain how the ETCS system works and what each part means:**
 
-![2025-04-09_23 48 52](https://github.com/user-attachments/assets/f640df3e-1fe1-46e3-ba2a-5b317596d28c)
+Create Realism adds an onboard ETCS (European Train Control System) display to manually driven trains. It shows the track ahead, signal state, speed limits (with Create: Tramways) and a braking curve so you know when to start slowing down.
 
-Now a few things before I start explaining:
+The display only appears while you are **at a train's controls**, not when riding as a passenger.
 
-- The system assumes your traveling straight unless you press either "A" or "D" to indicate the turn direction.
-- The overlay shows up in the top right when enabled in the config. The Admin of a server can also globally disable it.
+## Opening the display
 
+There are two ways to view the ETCS display:
 
+- **Compact HUD** — shown in the top-right corner while driving. Its size and speed unit can be changed in the [client config](Config).
+- **Cab display** — a full-screen, interactive version of the same display. Press `V` by default (rebindable under Controls → Create: Realism → Open ETCS Display).
 
- ### - 1 The Speedometer and Braking Curve.
-In the middle the needle shows you the current speed of the train on a scale presented on the outside. Around it there is an arc surrounding the speedometer. This is the braking curve. Whenever approaching a lower speed limit or a red signal, that curve will change to yellow and gradually "lower" itself down to the appropriate speed(20km/h in the case of red signals). You should make sure your speedometer does not exceed the braking curve as that may lead to a passing of a red signal.
+`ESC` closes the cab display without releasing the train controls. Pressing `ESC` again (after releasing it) leaves the controls as usual. The cab display keeps the game running in singleplayer, so the train, messages and route stay live while it is open.
 
-- Gray - The Braking Curve is not changing
-- Yellow - The Braking Curve is dropping 
-- Red - Your speed is higher than required by the Braking Curve.
+## Display overview
 
-Whenever Create Tramways is installed, the Max allowed speed showed by the curve (When it's gray) will be determined by the speed limit imposed by signs.Otherwise the max speed limit will be 300 or (0.4.5+) the max speed limit of your train  determined by the Create Config.
+![Cab display key map](etcs-cab-keys.png)
 
-### - 2 The track condition view
-Now this is a important part of ETCS, it shows you how far you have to the nearest speed signal and any speed limits(Tramways Required) on the way.From the example we can deduce that we have a bit more than a Kilometer to the nearest red signal indicated by the flag top-most flag with no number beside it.As you travel the flag indicator will move closer to the zero.In the occasion that the track in front of the train clears up(e.g. A automated train moves out of the way) The track conditions will reflect that showing a new distance to the nearest red signal.
+*The cab display with its bezel keys highlighted.*
 
-**Speed Limits(Tramways):**
-Whenever you have tramways installed and speed limits put on the track in front of the train the display will show you each of them as separate "flag" indicators with their appropriate set speed limit in km/h showed beside the flag.
+### 1. Speedometer and braking curve
 
-### - 3 Zoom in and out 
-Now theses are actually not clickable, but they are there to show you that if you press either **+** or **-** it will respectively zoom in and out on the track condition view to see the track conditions up to 4 km ahead of the train. If driving a high-speed train, it is recommended to be zoomed out. Zooming in is really helpful when driving into a station or when you have a lot of speed limits cramped beside each other.
+The needle shows the train's current speed on the scale around it.
 
-## Some Examples:
-![2025-04-06_01 45 26](https://github.com/user-attachments/assets/3a925eee-80e8-4ef7-a039-16bd3971c837) 
+The arc around the speedometer is the **braking curve** for the next restriction:
 
-Here The driver is around 700m from a red signal, and the Braking curve is dropping. Thankfully, his speed is below it, so he is safe for now
+- **Grey** — the allowed speed is steady.
+- **Yellow** — the braking curve is dropping; start braking soon.
+- **Red** — your speed is above the braking curve; brake now.
 
+The unit shown on the display is client-side: click the small km/h or mph label on the cab display to switch, or change the ETCS MPH option in the [client config](Config). Without Create: Tramways the display supervises against a 300 km/h ceiling; Create's own train top speed still limits the train.
 
-![2025-04-06_01 45 31](https://github.com/user-attachments/assets/7030de96-e741-4105-af8f-46bf553dbef5)
+### 2. Track overview
 
-Yikes! it looks like he has to start braking fast unless he want to end up in a crash,now with only 450 m to the speed limit, the driver is way over speeding.
+The vertical strip beside the speedometer shows the track ahead:
 
-![2025-04-07_23 27 16](https://github.com/user-attachments/assets/8c73edb4-dc5b-4872-a09f-a5ca2de9d013)
+- The topmost flag marks the nearest occupied signal (or the end of the tracked path), with its distance shown on the scale. If nothing is occupied inside the zoom range, the strip shows a truncated line with no flag.
+- With Create: Tramways installed, every speed-limit sign ahead appears as its own flag with the limit in km/h.
+- Signals and limits move closer as you travel, and the strip updates automatically when the track ahead clears.
 
-Here the user has Create:Tramways installed and has a bit over 1 km to the signal. In addition, he has 2 speed limit sings(239 km/h in 250m) and (179 km/h in 800m). He previously went over a speed limit sign limiting him to 240km/h as indicated by the braking curve being gray at 240km/h.
+Press `+` or `-` to zoom the overview between 1, 2 and 4 km ahead. The cab display also has clickable zoom keys on its right edge.
 
+### 3. Message window
 
+The cab display has a message window for route-guidance and status messages. Each message has a timestamp and a severity-coloured border:
+
+- **Grey** — information.
+- **Amber** — advisory.
+- **Red** — warning.
+
+The two arrow keys above the bottom row page through the messages from the current drive.
+
+### 4. Target panel and turn chevrons
+
+When [Route Guidance](RouteGuidance) is active, the right-hand panel shows:
+
+- the destination station;
+- the remaining distance;
+- the distance to the next turn;
+- large amber chevrons in the left gutter of the track overview for the next two turns.
+
+A small lamp beside the speed-unit label shows the route state: **amber** while a route request is pending, **green** once the server has confirmed it.
+
+### 5. Cab display keys
+
+| Key | Function |
+|-----|----------|
+| Main | Back to the default display / close the cab display |
+| Over-ride | Not assigned |
+| Data view | Not assigned |
+| Spec | Route guidance settings ([Route Guidance](RouteGuidance)) |
+| Wrench | Per-train settings ([Train Settings](TrainSettings)) |
+| Zoom + / − | Zoom the track overview |
+| Up / Down | Move the selection in a menu |
+| Enter (knob) | Accept the selected entry |
+| Message up / down | Scroll through the message archive |
+| km/h / mph label | Switch speed unit |
+
+Menu rows can also be clicked directly. While the station list is open, type to search and press backspace to erase.
+
+## Direction and junctions
+
+The ETCS scan follows the train's actual direction of travel, including when driving in reverse — you do not need to tell it which way the train is facing.
+
+At junctions the scan follows the turn direction you select with Create's `A` / `D` controls. If a [guided route](RouteGuidance) is active, the route takes precedence and the ETCS scans along it all the way to the destination station.
+
+## Related pages
+
+- [Route Guidance](RouteGuidance)
+- [Train Settings](TrainSettings)
+- [Config](Config)
+- [Create: Tramways](https://modrinth.com/mod/tramways)
